@@ -61,11 +61,38 @@ section.photo-grid-bg[data-marpit-advanced-background="background"] > div[data-m
   line-height: 1.3;
   margin-top: 1.2em;
 }
+.closing-report {
+  align-items: center;
+  display: grid;
+  gap: 1.5em;
+  grid-template-columns: 1fr auto;
+  margin-top: 1.4em;
+}
+.closing-report p {
+  margin: 0;
+}
+.closing-report strong {
+  color: #555;
+  display: block;
+  font-size: 0.55em;
+  margin-bottom: 0.35em;
+}
+.closing-report span {
+  color: #666;
+  display: block;
+  font-size: 0.46em;
+  line-height: 1.45;
+}
+.closing-report > a {
+  font-size: 0.52em;
+  font-weight: 700;
+  white-space: nowrap;
+}
 .closing-credits {
   display: grid;
   gap: 1.8em;
   grid-template-columns: 1fr 1fr;
-  margin-top: 2.4em;
+  margin-top: 1.8em;
 }
 .closing-credit h2 {
   color: #555;
@@ -351,6 +378,11 @@ flowchart LR
 ---
 
 # Thanks for listening
+
+<div class="closing-report">
+<p><strong>這堂課的成果如何？</strong><span>課程結束後，另外整理了實際課堂、全班成果、Git 紀錄與教學反思。</span></p>
+<a href="http://denny.one/SITCON-Camp-2026-SE/report/" target="_blank">查看課程成果報告 →</a>
+</div>
 
 <div class="closing-credits">
 <section class="closing-credit">
